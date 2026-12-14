@@ -1,0 +1,16 @@
+spring:
+  application:
+    name: Xakaton
+  datasource:
+    url: jdbc:postgresql://localhost:5432/xakaton
+    username: admin
+    password: password
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+  jackson:
+    property-naming-strategy: SNAKE_CASE
+  ollama:
+    url: http://localhost:11434
+    model: gemma3:4b
